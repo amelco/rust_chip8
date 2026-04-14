@@ -7,4 +7,4 @@ authors = ["Andre Herman <amelco.herman@gmail.com>"]
 
 [dependencies]
 minifb = "0.10.2"
-rand = "0.7.3"
+rand = "0.9.3"
